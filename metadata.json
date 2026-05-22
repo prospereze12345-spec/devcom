@@ -1,0 +1,6 @@
+{
+  "name": "MDCM Media Agency",
+  "description": "Professional, modern, and mobile-friendly website for MDCM media agency to propertly showcase services and attract clients.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
